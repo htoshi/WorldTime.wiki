@@ -1,1 +1,1 @@
-Welcome to the WorldTime wiki!
+![WorldTime](https://github.com/htoshi/WorldTime/wiki/worldtime.png)
